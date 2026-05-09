@@ -1,20 +1,20 @@
-# 🌸 Word Lens
+# 🌸 WORD LENS
 
-**Word Lens** is a beautiful, pink-themed Java Swing application that combines multilingual translation with creative text generation and real-time image retrieval via the Unsplash API.
+**Word Lens** is a Multilingual Image Retriever and Creative Text Generator developed as part of my B.Tech studies in Computer Science and Engineering at JCET.
 
-## ✨ Features
-*   **Multilingual Translation:** Supports 40+ languages (Malayalam, Hindi, Spanish, Japanese, etc.) using Google Translate's API.
-*   **Creative Descriptions:** Automatically generates "magical" descriptions based on your keywords.
-*   **Image Discovery:** Fetches high-quality images directly from Unsplash.
-*   **Modern UI:** Features a custom pink gradient palette, rounded components, and smooth anti-aliased rendering.
+![App Preview](app-preview.jpg)
 
-## 🚀 Getting Started
+## ✨ Core Features
+* **Magical Descriptions:** Automatically generates creative text for simple prompts.
+* **Multi-Language Support:** Translates text into 40+ languages, with optimized rendering for scripts like **Malayalam**.
+* **Real-time Image Retrieval:** Fetches high-definition images using the Unsplash API.
 
-### Prerequisites
-*   Java Development Kit (JDK) 11 or higher.
-*   An Unsplash API Access Key.
+## 🛠️ Technical Stack
+* **Language:** Java (Swing)
+* **APIs:** Unsplash, Google Translate
+* **Architecture:** Multi-threaded for zero-lag UI performance.
 
-### Setup
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/WordLens.git](https://github.com/YOUR_USERNAME/WordLens.git)
+## 🚀 How to Use
+1. Get an API key from [Unsplash Developers](https://unsplash.com/developers).
+2. Replace the `UNSPLASH_KEY` variable in the code.
+3. Compile and run `MultiLangAIApp.java`.
